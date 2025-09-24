@@ -1,103 +1,128 @@
-import Image from "next/image";
-
-export default function Home() {
+ export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main
+      style={{
+        fontFamily: "Arial, sans-serif",
+        background: "linear-gradient(135deg, #0f2027, #203a43, #2c5364)",
+        color: "#fff",
+        minHeight: "100vh",
+        padding: "40px",
+      }}
+    >
+      {/* Header */}
+      <header style={{ textAlign: "center", marginBottom: "60px" }}>
+        <h1 style={{ fontSize: "50px", fontWeight: "bold" }}>
+          🚀 Welcome to Shoaib Business Solutions
+        </h1>
+        <p style={{ fontSize: "20px", marginTop: "10px" }}>
+          Empowering Your Ideas into Reality with Modern Business Strategies
+        </p>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Services Section */}
+      <section
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+          gap: "25px",
+          marginBottom: "60px",
+        }}
+      >
+        <div
+          style={{
+            background: "#ffffff22",
+            padding: "25px",
+            borderRadius: "15px",
+            textAlign: "center",
+          }}
+        >
+          <h2>📊 Business Growth</h2>
+          <p>
+            We provide strategies and tools to take your business to the next
+            level.
+          </p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+        <div
+          style={{
+            background: "#ffffff22",
+            padding: "25px",
+            borderRadius: "15px",
+            textAlign: "center",
+          }}
         >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+          <h2>💻 Digital Solutions</h2>
+          <p>
+            From websites to apps, we deliver digital solutions that drive
+            success.
+          </p>
+        </div>
+        <div
+          style={{
+            background: "#ffffff22",
+            padding: "25px",
+            borderRadius: "15px",
+            textAlign: "center",
+          }}
         >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+          <h2>🤝 Consultancy</h2>
+          <p>
+            Expert advice to help you make the right business decisions with
+            confidence.
+          </p>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section
+        style={{
+          background: "#ffffff11",
+          padding: "40px",
+          borderRadius: "20px",
+          marginBottom: "60px",
+        }}
+      >
+        <h2 style={{ fontSize: "30px", marginBottom: "15px" }}>About Us</h2>
+        <p style={{ fontSize: "18px", lineHeight: "1.6" }}>
+          Shoaib Business Solutions is a modern consultancy and digital
+          innovation company. We help startups and enterprises grow with the
+          latest strategies, tools, and technologies.
+        </p>
+      </section>
+
+      {/* Contact Section */}
+      <section style={{ textAlign: "center", marginBottom: "60px" }}>
+        <h2 style={{ fontSize: "30px", marginBottom: "15px" }}>📞 Contact Us</h2>
+        <p style={{ fontSize: "18px" }}>
+          Email: info@shoaiBBusiness.com | Phone: +92 300 1234567
+        </p>
+        <button
+          style={{
+            marginTop: "20px",
+            padding: "12px 24px",
+            fontSize: "18px",
+            borderRadius: "10px",
+            border: "none",
+            cursor: "pointer",
+            background: "#00f2fe",
+            color: "#000",
+            fontWeight: "bold",
+          }}
         >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+          Get a Free Consultation
+        </button>
+      </section>
+
+      {/* Footer */}
+      <footer
+        style={{
+          textAlign: "center",
+          fontSize: "14px",
+          opacity: 0.7,
+          marginTop: "40px",
+        }}
+      >
+        © 2025 Shoaib Business Solutions. All rights reserved.
       </footer>
-    </div>
+    </main>
   );
 }
